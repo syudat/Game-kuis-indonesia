@@ -1,2 +1,3 @@
-# Game-kuis-indonesia
-Workspace build APK oleh Lucky APK Builder (GitHub Actions)
+# game kuis
+
+Dibangun otomatis menggunakan Lucky APK Builder & GitHub Actions.
